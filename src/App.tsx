@@ -154,14 +154,25 @@ export default function App() {
             transition={{ duration: 0.6 }}
           >
             <h1 className="font-display text-4xl md:text-6xl font-black text-[#1e293b] leading-[1.15] mb-4">
-              Simplifique seu <br />
-              planejamento <br />
-              com <br />
-              <span className="text-[#3b82f6]">+1000 Atividades</span> <br />
-              Pedagógicas
+              <span className="text-[#3b82f6] uppercase">+1000 Dinâmicas</span> <br />
+              <span className="text-xl md:text-2xl text-slate-400 block mt-2">para professores de</span>
+              PORTUGUÊS
             </h1>
+
+            <div className="max-w-[315px] mx-auto my-10 rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+              <div className="aspect-[9/16]">
+                <iframe
+                  className="w-full h-full"
+                  src="https://www.youtube.com/embed/U_JUGkW1cNI"
+                  title="YouTube video player"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                ></iframe>
+              </div>
+            </div>
             
-            <div className="relative inline-block mb-10 mt-4">
+            <div className="relative inline-block mb-10">
               {/* Button Shadow/Glow matching screenshot */}
               <div className="absolute -inset-4 bg-emerald-100 rounded-full blur-2xl opacity-60"></div>
               
@@ -173,10 +184,6 @@ export default function App() {
                 QUERO AS ATIVIDADES
               </button>
             </div>
-
-            <p className="text-xs md:text-sm text-slate-400 font-bold flex items-center justify-center gap-2 uppercase tracking-[0.1em]">
-              APENAS <span className="text-slate-900 font-black">R$ 9,90</span> • ACESSO VITALÍCIO
-            </p>
           </motion.div>
         </div>
       </header>
@@ -185,7 +192,7 @@ export default function App() {
       <section className="py-12 px-4 -mt-16 mb-20">
         <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
           {[
-            { label: 'Atividades Prontas', value: '+1000', icon: Layout },
+            { label: 'Dinâmicas Prontas', value: '+1000', icon: Layout },
             { label: 'Páginas em PDF', value: '1400+', icon: Printer },
             { label: 'Formato Digital', value: 'Envio no e-mail', icon: Download },
             { label: 'Entrega Imediata', value: 'Sem esperas', icon: Zap },
@@ -330,7 +337,7 @@ export default function App() {
                viewport={{ once: true }}
             >
               <h2 className="font-display text-4xl md:text-6xl font-black mb-8 leading-tight">
-                Receba <span className="text-sky-500">+1000 Atividades</span> <br className="hidden md:block" /> por Apenas R$ 9,90
+                Receba <span className="text-sky-500 font-black">+1000 Dinâmicas</span> <br className="hidden md:block" /> para Professores de Português
               </h2>
               
               <div className="flex flex-col gap-5 max-w-sm mx-auto mb-12 text-left bg-slate-50 p-8 rounded-3xl border border-slate-100">
@@ -338,7 +345,7 @@ export default function App() {
                   <div className="w-6 h-6 bg-emerald-600 rounded-full flex items-center justify-center flex-shrink-0">
                     <CheckCircle2 className="w-4 h-4 text-white" />
                   </div>
-                  <span className="font-bold text-slate-700">+1000 Atividades Pedagógicas</span>
+                  <span className="font-bold text-slate-700">+1000 Dinâmicas de Português</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <div className="w-6 h-6 bg-emerald-600 rounded-full flex items-center justify-center flex-shrink-0">
@@ -362,7 +369,10 @@ export default function App() {
                 <p className="text-emerald-600 font-bold uppercase tracking-tighter mt-2">Pagamento único e seguro</p>
               </div>
 
-              <button className="bg-emerald-600 hover:bg-emerald-700 text-white font-black py-4 px-10 rounded-full text-lg md:text-xl shadow-[0_20px_40px_rgba(5,150,105,0.2)] transition-all w-full flex items-center justify-center gap-3 transform hover:-translate-y-2 active:scale-95">
+              <button 
+                onClick={() => window.location.href = 'https://pay.wiapy.com/jNR3Hb-QIZ'}
+                className="bg-emerald-600 hover:bg-emerald-700 text-white font-black py-4 px-10 rounded-full text-lg md:text-xl shadow-[0_20px_40px_rgba(5,150,105,0.2)] transition-all w-full flex items-center justify-center gap-3 transform hover:-translate-y-2 active:scale-95"
+              >
                 QUERO AS ATIVIDADES
                 <ArrowRight className="w-6 h-6 opacity-50" />
               </button>
